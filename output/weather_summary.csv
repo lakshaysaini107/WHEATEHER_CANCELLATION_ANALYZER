@@ -1,0 +1,27 @@
+scope,dimension,category,total_bookings,completed_bookings,cancelled_bookings,no_show_bookings,cancellation_rate_pct,no_show_rate_pct
+Combined,Overall,All Bookings,1561,1146,376,39,24.09,2.5
+Combined,Rain Category,Heavy Rain (>=20mm),221,141,76,4,34.39,1.81
+Combined,Rain Category,Non-Heavy Rain (<20mm),1340,1005,300,35,22.39,2.61
+Combined,Temperature Category,Extreme Cold (<=5C),7,5,2,0,28.57,0.0
+Combined,Temperature Category,Extreme Heat (>=35C),276,210,57,9,20.65,3.26
+Combined,Temperature Category,Normal Temp (5-35C),1278,931,317,30,24.8,2.35
+Combined,Combined Weather,Extreme Cold,2,2,0,0,0.0,0.0
+Combined,Combined Weather,Extreme Heat,275,209,57,9,20.73,3.27
+Combined,Combined Weather,Heavy Rain,221,141,76,4,34.39,1.81
+Combined,Combined Weather,Normal,1063,794,243,26,22.86,2.45
+Goa,Overall,All Bookings,866,617,226,23,26.1,2.66
+Goa,Rain Category,Heavy Rain (>=20mm),141,82,55,4,39.01,2.84
+Goa,Rain Category,Non-Heavy Rain (<20mm),725,535,171,19,23.59,2.62
+Goa,Temperature Category,Extreme Heat (>=35C),276,210,57,9,20.65,3.26
+Goa,Temperature Category,Normal Temp (5-35C),590,407,169,14,28.64,2.37
+Goa,Combined Weather,Extreme Heat,275,209,57,9,20.73,3.27
+Goa,Combined Weather,Heavy Rain,141,82,55,4,39.01,2.84
+Goa,Combined Weather,Normal,450,326,114,10,25.33,2.22
+Manali,Overall,All Bookings,695,529,150,16,21.58,2.3
+Manali,Rain Category,Heavy Rain (>=20mm),80,59,21,0,26.25,0.0
+Manali,Rain Category,Non-Heavy Rain (<20mm),615,470,129,16,20.98,2.6
+Manali,Temperature Category,Extreme Cold (<=5C),7,5,2,0,28.57,0.0
+Manali,Temperature Category,Normal Temp (5-35C),688,524,148,16,21.51,2.33
+Manali,Combined Weather,Extreme Cold,2,2,0,0,0.0,0.0
+Manali,Combined Weather,Heavy Rain,80,59,21,0,26.25,0.0
+Manali,Combined Weather,Normal,613,468,129,16,21.04,2.61

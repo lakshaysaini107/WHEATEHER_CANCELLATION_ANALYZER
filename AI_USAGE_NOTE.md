@@ -1,0 +1,5 @@
+- **AI Assistant Used:** Antigravity (Gemini) assisted with auditing, refactoring the analysis engine, building the FastAPI backend and Next.js dashboard, and expanding tests.
+- **Generated Components:** `src/weather_analyzer.py` (retry, TTL cache, dynamic insights), `backend/app.py`, `frontend/` (Next.js + Recharts), `vercel.json`, and `tests/test_api.py`.
+- **Fixes Applied:** Removed the hardcoded Streamlit insight paragraph in favor of dynamic numerator/denominator calculations, sample-size warnings, and missing-weather guards.
+- **API & Merge Hardening:** Added exponential-backoff retries, strict `daily` JSON schema validation, `User-Agent` headers, and `keep_default_na=False` to preserve literal `'None'` loyalty tiers.
+- **Verification:** Ran `python -m unittest discover -s tests -v` (12 unit & FastAPI tests passed) and `npm run build` in `frontend/` (compiled and type-checked cleanly).
